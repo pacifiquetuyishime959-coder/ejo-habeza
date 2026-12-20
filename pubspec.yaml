@@ -1,5 +1,5 @@
 name: ejo_habeza
-description: Plateforme numérique de développement personnel, d'apprentissage et de productivité des jeunes (FR/RN, hors-ligne).
+description: Plateforme numerique de developpement personnel, d'apprentissage, de productivite et d'autonomisation des jeunes (FR/RN, hors-ligne).
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -20,7 +20,7 @@ dev_dependencies:
 flutter_launcher_icons:
   android: true
   ios: false
-  image_path: "logo.png"
+  image_path: "Ejo Heza.jpeg"
 
 flutter:
   uses-material-design: true
